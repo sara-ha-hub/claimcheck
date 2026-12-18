@@ -1,0 +1,69 @@
+﻿blind_id,invoice_line_number,invoice_line_text,system_judgment,clause_id,cited_policy_quote,full_policy_clause_text,evidence_accurate,citation_correct,judgment_valid,reviewer_comments
+AUD-01,4,"Prescription: ibuprofen 600 mg, 30 tablets",COVERED,C-044,"A prescription medicine is covered, whatever its strength and quantity. Examples are a pain reliever on prescription and an antibiotic on prescription.","C-044 | Pharmacy and supplies
+A prescription medicine is covered, whatever its strength and quantity.
+Examples are a pain reliever on prescription and an antibiotic on
+prescription.",,,,
+AUD-02,3,"Open-scanner MRI, shoulder, without contrast",COVERED,C-011,An open MRI without contrast of a named body region is covered. An open MRI uses an open scanner in place of a closed tunnel.,"C-011 | Imaging (MRI, CT)
+An open MRI without contrast of a named body region is covered. An open MRI
+uses an open scanner in place of a closed tunnel.",,,,
+AUD-03,3,"Open-scanner MRI, shoulder, without contrast",COVERED,C-011,An open MRI without contrast of a named body region is covered. An open MRI uses an open scanner in place of a closed tunnel.,"C-011 | Imaging (MRI, CT)
+An open MRI without contrast of a named body region is covered. An open MRI
+uses an open scanner in place of a closed tunnel.",,,,
+AUD-04,2,"Prescription: ibuprofen 600 mg, 30 tablets",COVERED,C-044,"A prescription medicine is covered, whatever its strength and quantity. Examples are a pain reliever on prescription and an antibiotic on prescription.","C-044 | Pharmacy and supplies
+A prescription medicine is covered, whatever its strength and quantity.
+Examples are a pain reliever on prescription and an antibiotic on
+prescription.",,,,
+AUD-05,4,"Telehealth visit by video, follow-up",COVERED,C-002,A telehealth visit by video with a physician is covered on the same terms as a visit in the office. This applies to a first visit and to a follow-up visit.,"C-002 | Office visits
+A telehealth visit by video with a physician is covered on the same terms as
+a visit in the office. This applies to a first visit and to a follow-up
+visit.",,,,
+AUD-06,4,Brace sizing and adjustment by supplier,COVERED,C-031,"The fitting and the adjustment of a brace or of crutches are covered, including a later adjustment of the same item.","C-031 | Durable medical equipment (braces, crutches)
+The fitting and the adjustment of a brace or of crutches are covered,
+including a later adjustment of the same item.",,,,
+AUD-07,2,"Prescription: ibuprofen 600 mg, 30 tablets",COVERED,C-044,"A prescription medicine is covered, whatever its strength and quantity. Examples are a pain reliever on prescription and an antibiotic on prescription.","C-044 | Pharmacy and supplies
+A prescription medicine is covered, whatever its strength and quantity.
+Examples are a pain reliever on prescription and an antibiotic on
+prescription.",,,,
+AUD-08,4,"Telehealth visit by video, follow-up",COVERED,C-002,A telehealth visit by video with a physician is covered on the same terms as a visit in the office. This applies to a first visit and to a follow-up visit.,"C-002 | Office visits
+A telehealth visit by video with a physician is covered on the same terms as
+a visit in the office. This applies to a first visit and to a follow-up
+visit.",,,,
+AUD-09,1,"MRI scan of the lower back, without contrast",COVERED,C-009,"An MRI without contrast of a named body region is covered. Examples of a body region are the knee, the shoulder, the brain and the lumbar spine.","C-009 | Imaging (MRI, CT)
+An MRI without contrast of a named body region is covered. Examples of a body
+region are the knee, the shoulder, the brain and the lumbar spine.",,,,
+AUD-10,1,"Office visit, review of test results",COVERED,C-003,"An office visit to discuss the results of an MRI, a CT scan or a laboratory test with the physician is covered as a follow-up visit.","C-003 | Office visits
+An office visit to discuss the results of an MRI, a CT scan or a laboratory
+test with the physician is covered as a follow-up visit.",,,,
+AUD-11,2,"Physiotherapy session, electrotherapy",COVERED,C-021,"Electrotherapy, therapeutic ultrasound, and heat therapy or cold therapy that are given as part of a physiotherapy session are covered.","C-021 | Physiotherapy
+Electrotherapy, therapeutic ultrasound, and heat therapy or cold therapy that
+are given as part of a physiotherapy session are covered.",,,,
+AUD-12,4,"Physiotherapy session, therapeutic exercise",COVERED,C-019,A physiotherapy session of therapeutic exercise or manual therapy is covered. Manual therapy includes joint mobilization and the therapeutic massage of an injured muscle.,"C-019 | Physiotherapy
+A physiotherapy session of therapeutic exercise or manual therapy is covered.
+Manual therapy includes joint mobilization and the therapeutic massage of an
+injured muscle.",,,,
+AUD-13,4,Brace sizing and adjustment by supplier,COVERED,C-031,"The fitting and the adjustment of a brace or of crutches are covered, including a later adjustment of the same item.","C-031 | Durable medical equipment (braces, crutches)
+The fitting and the adjustment of a brace or of crutches are covered,
+including a later adjustment of the same item.",,,,
+AUD-14,4,"Physiotherapy session, therapeutic exercise",COVERED,C-019,A physiotherapy session of therapeutic exercise or manual therapy is covered. Manual therapy includes joint mobilization and the therapeutic massage of an injured muscle.,"C-019 | Physiotherapy
+A physiotherapy session of therapeutic exercise or manual therapy is covered.
+Manual therapy includes joint mobilization and the therapeutic massage of an
+injured muscle.",,,,
+AUD-15,1,"Office visit, review of test results",COVERED,C-003,"An office visit to discuss the results of an MRI, a CT scan or a laboratory test with the physician is covered as a follow-up visit.","C-003 | Office visits
+An office visit to discuss the results of an MRI, a CT scan or a laboratory
+test with the physician is covered as a follow-up visit.",,,,
+AUD-16,1,"MRI scan of the lower back, without contrast",COVERED,C-009,"An MRI without contrast of a named body region is covered. Examples of a body region are the knee, the shoulder, the brain and the lumbar spine.","C-009 | Imaging (MRI, CT)
+An MRI without contrast of a named body region is covered. Examples of a body
+region are the knee, the shoulder, the brain and the lumbar spine.",,,,
+AUD-17,2,"Physiotherapy session, electrotherapy",COVERED,C-021,"Electrotherapy, therapeutic ultrasound, and heat therapy or cold therapy that are given as part of a physiotherapy session are covered.","C-021 | Physiotherapy
+Electrotherapy, therapeutic ultrasound, and heat therapy or cold therapy that
+are given as part of a physiotherapy session are covered.",,,,
+AUD-18,4,Pair of forearm crutches,COVERED,C-030,"Crutches are covered. This includes forearm crutches and underarm crutches, whether they are supplied as a pair or as a single crutch.","C-030 | Durable medical equipment (braces, crutches)
+Crutches are covered. This includes forearm crutches and underarm crutches,
+whether they are supplied as a pair or as a single crutch.",,,,
+AUD-19,4,"Prescription: ibuprofen 600 mg, 30 tablets",COVERED,C-044,"A prescription medicine is covered, whatever its strength and quantity. Examples are a pain reliever on prescription and an antibiotic on prescription.","C-044 | Pharmacy and supplies
+A prescription medicine is covered, whatever its strength and quantity.
+Examples are a pain reliever on prescription and an antibiotic on
+prescription.",,,,
+AUD-20,4,Pair of forearm crutches,COVERED,C-030,"Crutches are covered. This includes forearm crutches and underarm crutches, whether they are supplied as a pair or as a single crutch.","C-030 | Durable medical equipment (braces, crutches)
+Crutches are covered. This includes forearm crutches and underarm crutches,
+whether they are supplied as a pair or as a single crutch.",,,,
